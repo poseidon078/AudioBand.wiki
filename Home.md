@@ -1,0 +1,2 @@
+![](/Audioband_summer project'20.jpg)
+**Audioband is a  wrist-worn system that aims to achieve hand gesture sensing using Ultrasonic Beamforming and Acoustic Reflectometry technique. It involves the recognition of a signal set consisting of a fixed number of specific signals received through reflection at hand. We inspect the geometry of the hand and the placement of fingers with reference to three axes, two at the palm and one at fingers, subsequently leading to the identification of the gesture.**
