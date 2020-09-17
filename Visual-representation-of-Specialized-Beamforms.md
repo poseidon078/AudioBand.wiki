@@ -1,1 +1,1 @@
-![](https://github.com/poseidon078/AudioBand/blob/master/Audioband_summer%20project'20%20(7).Jpg)
+![](https://github.com/poseidon078/AudioBand/blob/master/Audioband_summer%20project'20%20(7).jpg)
